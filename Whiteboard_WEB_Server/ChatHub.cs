@@ -6,7 +6,6 @@ namespace Whiteboard_WEB_Server
 	public class ChatHub : Hub
 	{
 
-
 		public async Task Sending_a_Message_to_Clients(string username, string message)
 		{
 			string username_temporarily = Context.ConnectionId.ToString();
